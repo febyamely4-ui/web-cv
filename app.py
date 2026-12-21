@@ -12,9 +12,9 @@ with st.sidebar:
     st.divider()
     
     st.subheader("📬 Contact & Links")
-    st.link_button("📧 Email Me", "mailto:youremail@gmail.com", use_container_width=True)
-    st.link_button("💬 WhatsApp", "https://wa.me", use_container_width=True)
-    st.link_button("💻 GitHub", "https://github.com", use_container_width=True)
+    st.link_button("📧 Email Me", "mailto:feby.amely4@gmail.com", use_container_width=True)
+    st.link_button("💬 WhatsApp", "https://wa.me/6283132198790", use_container_width=True)
+    st.link_button("💻 GitHub", "https://github.com/febyamely4-ui", use_container_width=True)
     
     st.divider()
     st.subheader("🌐 Languages")
