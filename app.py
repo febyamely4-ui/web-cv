@@ -129,7 +129,7 @@ with tab_karakter:
             "- **Early-Stage Coding Experience:** Started formal programming in college; actively closing the gap by building hands-on Python projects like this web portfolio.\n"
             "- **Over-Analyzing Minor Errors:** Sometimes spend extra time debugging small details; currently practicing structured time-boxing to stay efficient."
         )
-st.snows()
+st.snow()
 st.divider()
 st.subheader("✨ Hobbies")
 
@@ -143,7 +143,7 @@ with col1:
 with col2:
     with st.container(border=True):
         st.markdown("#### 📖 Reading")
-        st.caption("Online novels & light reading")
+        st.caption("Novels & light reading")
 
 with col3:
     with st.container(border=True):
