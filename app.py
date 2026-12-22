@@ -50,7 +50,7 @@ with tab_cv:
     
     with col_edu:
         st.subheader("🎓 Education")
-        st.write("**B.Sc. in Information Systems** — Muhammadiyah University of North Sumatera (2026 – Present)")
+        st.write("**B.Sc. in Information Systems** — Muhammadiyah University of North Sumatera (2026 – 2030)")
         st.caption("Relevant Coursework: Algorithms & Programming (Python), Database Concepts, Introduction to Information Systems.")
         
         st.write("**Vocational High School (SMK) in Computer & Network Engineering (TKJ)** — Brigjend Katamso 1 Vocational High School (2023 – 2026)")
