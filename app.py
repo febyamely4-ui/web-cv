@@ -16,7 +16,7 @@ with st.sidebar:
     st.link_button("💬 WhatsApp", "https://wa.me/6283132198790", use_container_width=True)
     st.link_button("💻 GitHub", "https://github.com/febyamely4-ui", use_container_width=True)
 
-   import glob
+    import glob
 
     pdf_files = glob.glob("*.pdf")
     if pdf_files:
