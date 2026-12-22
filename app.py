@@ -143,7 +143,7 @@ with col1:
 with col2:
     with st.container(border=True):
         st.markdown("#### 📖 Reading")
-        st.caption("Novels & light reading")
+        st.caption("Novels, History & Critical Discussions")
 
 with col3:
     with st.container(border=True):
