@@ -16,7 +16,7 @@ with st.sidebar:
     st.link_button("💬 WhatsApp", "https://wa.me/6283132198790", use_container_width=True)
     st.link_button("💻 GitHub", "https://github.com/febyamely4-ui", use_container_width=True)
 
-with open("Application Lettter.pdf", "rb") as file:
+    with open("Application Lettter.pdf", "rb") as file:
         st.download_button(
             label="📄 Download Application Letter",
             data=file,
