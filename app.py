@@ -24,14 +24,14 @@ with st.sidebar:
 # --- MAIN PAGE ---
 st.title("Welcome to My Digital Portfolio!")
 st.write(
-    "I am a 1st-semester **Information Systems** undergraduate with a vocational background in "
+    "I am a Fresh Graduate **Information Systems** undergraduate with a vocational background in "
     "**Computer and Network Engineering (TKJ)**. Currently focused on building a strong foundation in "
     "**Python programming**, **Database Systems**, and administrative data operations."
 )
 
 # Quick Highlights
 m1, m2, m3 = st.columns(3)
-m1.metric("Current Education", "1st Semester", "Information Systems")
+m1.metric("Current Education", "Fresh Graduate", "Information Systems")
 m2.metric("Vocational Background", "SMK TKJ", "Networking & Hardware")
 m3.metric("Internship Experience", "2 Placements", "Government Agencies")
 
