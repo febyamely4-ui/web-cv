@@ -15,7 +15,16 @@ with st.sidebar:
     st.link_button("📧 Email Me", "mailto:feby.amely4@gmail.com", use_container_width=True)
     st.link_button("💬 WhatsApp", "https://wa.me/6283132198790", use_container_width=True)
     st.link_button("💻 GitHub", "https://github.com/febyamely4-ui", use_container_width=True)
-  
+
+    with open("surat lamaran kerja.pdf", "rb") as file:
+        st.download_button(
+            label="📄 Download Application Letter",
+            data=file,
+            file_name="Application_Letter.pdf",
+            mime="application/pdf",
+            use_container_width=True
+        )
+
     st.divider()
     st.subheader("🌐 Languages")
     st.write("- **Indonesian:** Native")
