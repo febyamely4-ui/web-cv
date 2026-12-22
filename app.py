@@ -15,7 +15,7 @@ with st.sidebar:
     st.link_button("📧 Email Me", "mailto:feby.amely4@gmail.com", use_container_width=True)
     st.link_button("💬 WhatsApp", "https://wa.me/6283132198790", use_container_width=True)
     st.link_button("💻 GitHub", "https://github.com/febyamely4-ui", use_container_width=True)
-    
+  
     st.divider()
     st.subheader("🌐 Languages")
     st.write("- **Indonesian:** Native")
@@ -129,3 +129,23 @@ with tab_karakter:
             "- **Early-Stage Coding Experience:** Started formal programming in college; actively closing the gap by building hands-on Python projects like this web portfolio.\n"
             "- **Over-Analyzing Minor Errors:** Sometimes spend extra time debugging small details; currently practicing structured time-boxing to stay efficient."
         )
+st.snows()
+st.divider()
+st.subheader("✨ Hobbies")
+
+col1, col2, col3 = st.columns(3)
+
+with col1:
+    with st.container(border=True):
+        st.markdown("#### 🎮 Gaming")
+        st.caption("Multiplayer & simulation games")
+
+with col2:
+    with st.container(border=True):
+        st.markdown("#### 📖 Reading")
+        st.caption("Online novels & light reading")
+
+with col3:
+    with st.container(border=True):
+        st.markdown("#### 📸 Photography")
+        st.caption("Street & landscape photography")
